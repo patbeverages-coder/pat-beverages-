@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pat Beverages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f3f6f9;
+    color: #1f2933;
+    line-height: 1.6;
+  }
+
+  header {
+    background: linear-gradient(135deg, #2e7d32, #1b5e20);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    margin-bottom: 10px;
+    font-size: 36px;
+  }
+
+  header p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 16px;
+    opacity: 0.95;
+  }
+
+  section {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  }
+
+  h2 {
+    margin-top: 0;
+    border-left: 5px solid #2e7d32;
+    padding-left: 10px;
+  }
+
+  .product {
+    margin-bottom: 20px;
+  }
+
+  .product h3 {
+    margin-bottom: 5px;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+  }
+
+  ul li {
+    background: #e8f5e9;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+  }
+
+  footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+  }
+
+  .contact {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .contact a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.product-img {
+  width: 100%;
+  height: 150px;
+  background: #e8f5e9;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2e7d32;
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+</style>
+<body>
+  <header>
+  <div style="text-align:right; font-size:14px;">
+    <button onclick="setLang('en')">English</button>
+    <button onclick="setLang('sw')">Kiswahili</button>
+  </div>
+
+  <h1 data-en="Pat Beverages" data-sw="Pat Beverages">Pat Beverages</h1>
+  <p
+    data-en="Quality spices and herbal beverages made in Uganda"
+    data-sw="Viungo na vinywaji vya asili vyenye ubora vilivyotengenezwa Uganda">
+    Quality spices and herbal beverages made in Uganda
+  </p>
+</header>
+
+  <h1>Pat Beverages</h1>
+  <p>
+    Pat Beverages is a food and beverage company based in Kampala, Uganda.
+    We produce high-quality spices and herbal beverages for homes and businesses.
+  </p>
+
+<h2 data-en="Our Products" data-sw="Bidhaa Zetu">Our Products</h2>
+
+<section>
+  <h2 data-en="Our Products" data-sw="Bidhaa Zetu">Our Products</h2>
+
+  <div class="products-grid">
+
+    <div class="product">
+      <div class="product-img">Product Image</div>
+      <h3 data-en="Tayari Curry Powder" data-sw="Poda ya Kari Tayari">
+        Tayari Curry Powder
+      </h3>
+      <p
+        data-en="A rich blend of spices made to enhance the flavor of your meals."
+        data-sw="Mchanganyiko bora wa viungo unaoongeza ladha ya chakula chako.">
+        A rich blend of spices made to enhance the flavor of your meals.
+      </p>
+    </div>
+
+    <div class="product">
+      <div class="product-img">Product Image</div>
+      <h3 data-en="Tayari Tembeya Powder" data-sw="Poda ya Tembeya Tayari">
+        Tayari Tembeya Powder
+      </h3>
+      <p
+        data-en="Traditional spice powder prepared with carefully selected natural ingredients."
+        data-sw="Poda ya asili iliyotengenezwa kwa viungo vilivyochaguliwa kwa uangalifu.">
+        Traditional spice powder prepared with carefully selected natural ingredients.
+      </p>
+    </div>
+
+    <div class="product">
+      <div class="product-img">Product Image</div>
+      <h3 data-en="Tayari Tangawizi Tea" data-sw="Chai ya Tangawizi Tayari">
+        Tayari Tangawizi Tea
+      </h3>
+      <p
+        data-en="Ginger-based herbal tea that supports warmth, wellness, and energy."
+        data-sw="Chai ya asili ya tangawizi inayosaidia afya, joto na nguvu.">
+        Ginger-based herbal tea that supports warmth, wellness, and energy.
+      </p>
+    </div>
+
+    <div class="product">
+      <div class="product-img">Coming Soon</div>
+      <h3
+        data-en="More Products Coming Soon"
+        data-sw="Bidhaa Nyingine Zinakuja Hivi Karibuni">
+        More Products Coming Soon
+      </h3>
+      <p
+        data-en="Pat Beverages is expanding its product line to serve more customers worldwide."
+        data-sw="Pat Beverages inaendelea kupanua bidhaa zake kuwahudumia wateja duniani kote.">
+        Pat Beverages is expanding its product line to serve more customers worldwide.
+      </p>
+    </div>
+
+  </div>
+</section>
+<section>
+  <h2
+    data-en="Why Choose Pat Beverages"
+    data-sw="Kwa Nini Uchague Pat Beverages">
+    Why Choose Pat Beverages
+  </h2>
+
+  <ul>
+    <li
+      data-en="Based in Kampala, Uganda"
+      data-sw="Kampuni iliyoko Kampala, Uganda">
+      Based in Kampala, Uganda
+    </li>
+
+    <li
+      data-en="High-quality spices and herbal products"
+      data-sw="Viungo na bidhaa za asili zenye ubora wa hali ya juu">
+      High-quality spices and herbal products
+    </li>
+
+    <li
+      data-en="Supplying East, Central & Southern Africa"
+      data-sw="Tunasambaza Afrika Mashariki, Kati na Kusini">
+      Supplying East, Central & Southern Africa
+    </li>
+
+    <li
+      data-en="Trusted by homes and businesses"
+      data-sw="Inaaminika na familia na biashara">
+      Trusted by homes and businesses
+    </li>
+  </ul>
+</section>
+``
+<section>
+  <h2
+    data-en="Where We Supply"
+    data-sw="Mahali Tunaposambaza">
+    Where We Supply
+  </h2>
+
+  <ul>
+    <li>🇺🇬 Uganda</li>
+    <li>🇹🇿 Tanzania</li>
+    <li>🇧🇮 Burundi</li>
+    <li>🇷🇼 Rwanda</li>
+    <li>🇿🇲 Zambia</li>
+    <li>🇨🇩 Congo</li>
+    <li>🌍 Worldwide</li>
+  </ul>
+</section>
+
+<footer>
+  <h3
+    data-en="Contact Pat Beverages"
+    data-sw="Wasiliana na Pat Beverages">
+    Contact Pat Beverages
+  </h3>
+
+  <div class="contact">
+    <a href="https://wa.me/256XXXXXXXXX">📱 WhatsApp</a>
+    <a href="mailto:info@patbeverages.com">✉️ Email</a>
+  </div>
+
+  <p
+    data-en="Kampala, Uganda · Supplying Worldwide"
+    data-sw="Kampala, Uganda · Tunasambaza Dunia Nzima">
+    Kampala, Uganda · Supplying Worldwide
+  </p>
+</footer>
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-en]').forEach(el => {
+      el.innerText = el.getAttribute('data-' + lang);
+    });
+  }
+</script>
+</body>
+</html>
